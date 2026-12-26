@@ -50,7 +50,6 @@ Attempts are appended to `.migrator/runs/attempts.jsonl`.
 ## Setup
 
 ```bash
-cd ~/Desktop/flask-fastapi-migrator
 make install
 cp .env.example .env   # add OPENAI_API_KEY for migrate
 ```
